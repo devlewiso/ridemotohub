@@ -587,7 +587,12 @@ def corregir(post, problemas, fuentes):
     limpio = {k: v for k, v in post.items()}
     urls = ', '.join(f['url'] for f in fuentes)
     aviso = ''
-    if any('enlazar' in str(p) or 'enlace' in str(p) or 'enlaces' in str(p) for p in problemas):
+    if any('palabras' in str(p) for p in problemas):
+        aviso = ('\n\nFALTA CANTIDAD: el artículo quedó corto. Añade al menos un subtítulo `##` nuevo y desarrolla '
+                 '2 o 3 párrafos adicionales con datos concretos que sí estén en las fuentes (cifras, fechas, '
+                 'modelos, qué significa para quien anda en moto en Guatemala). El contador externo rechaza todo '
+                 'por debajo de 600 palabras: para pasar debes quedarte en 680 o más.')
+    elif any('enlazar' in str(p) or 'enlace' in str(p) or 'enlaces' in str(p) for p in problemas):
         aviso = ('\n\nFALTA CRÍTICO: el cuerpo aún no trae enlaces suficientes. Añádelos así, con las URL de la lista '
                  'de abajo, formato [texto](URL exacta). El artículo se descarta sin ellos. URLs válidas: ' + urls)
     nuevo = modelo_completo(f"""Corrige este artículo para resolver TODOS los problemas. Si un dato no se puede respaldar con las fuentes, quítalo.
