@@ -1,0 +1,9 @@
+[Unit]
+Description=RideMotoHub IA: 6:30, hora de Guatemala
+
+[Timer]
+OnCalendar=*-*-* 06:30:00 America/Guatemala
+Persistent=true
+
+[Install]
+WantedBy=timers.target

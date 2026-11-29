@@ -1,0 +1,11 @@
+[Unit]
+Description=RideMotoHub IA (genera y publica un artículo de motos)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/.local/share/moto-ia/ridemotohub
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=MOTO_IA_CLON=1
+ExecStart=/usr/bin/python3 -B scripts/moto-ia/publicar.py
+TimeoutStartSec=50min
