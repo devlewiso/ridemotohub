@@ -501,6 +501,7 @@ Reglas de contenido:
 - Explica con tus palabras: no traduzcas ni parafrasees párrafo por párrafo, y nada de frases largas copiadas.
 - Aporta valor propio: qué significa en la práctica y qué conviene hacer para quien anda en moto en Guatemala. Redáctalo de forma que se note que es tu lectura ("lo más probable", "conviene"), sin anunciar
   que es análisis, y no inventes datos sobre ningún país.
+- Los eventos se presentan como anuncios de eventos existentes organizados por terceros: nunca el sitio ni la redacción invitan, convocan, organizan ni prometen asistencia. Frases como "nos esperamos ahí" o "no te lo pierdas" están prohibidas.
 - No finjas experiencia propia: nada de "probamos" ni "en nuestra experiencia". No menciones estas reglas, cómo se clasifican
   los medios, las fuentes "proporcionadas" ni que eres una IA: el lector solo ve un artículo.
 
